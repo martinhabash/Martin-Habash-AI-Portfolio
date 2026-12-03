@@ -43,4 +43,6 @@ All five papers are in [AI-Applications-ITAI2372](AI-Applications-ITAI2372).
 
 ## Contact
 
+Email: martinkkhabashkk@gmail.com
+
 GitHub: [github.com/martinhabash](https://github.com/martinhabash)
