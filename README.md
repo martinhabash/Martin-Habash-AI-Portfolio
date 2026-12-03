@@ -1,8 +1,8 @@
 # Martin Habash: Applied AI Portfolio
 
-Applied AI and Robotics program, Houston Community College.
+Portfolio for ITAI 1378, Computer Vision and AI, Applied AI and Robotics program, Houston Community College.
 
-I am a student building practical AI projects. My strongest work so far is EcoSort, a computer vision app that sorts waste photos into six categories. My coursework also covers machine learning, natural language processing, and how AI is used in finance, hiring, and city transportation.
+I am a student building practical AI projects. My strongest work is EcoSort, a computer vision app that sorts waste photos into six categories. This portfolio holds my ITAI 1378 final project, labs, and reflections. It also includes work from two other AI courses.
 
 ## Education
 
@@ -13,22 +13,16 @@ I am a student building practical AI projects. My strongest work so far is EcoSo
 
 - Python, Jupyter Notebook, Google Colab
 - TensorFlow and Keras, transfer learning with MobileNetV2
+- PyTorch basics, YOLO11 and SAM 2 through Ultralytics
 - scikit-learn, NumPy, Matplotlib
 - Streamlit for simple web apps
 - Git and GitHub
-- Writing about AI ethics, bias, privacy, and human oversight
 
-## Courses
+## ITAI 1378: Computer Vision and AI
 
-| Course | What it covered | Folder |
-|---|---|---|
-| ITAI 1378 Computer Vision and AI | Image processing, classification, object detection, and a final project that ships a working app | [ComputerVision-ITAI1378](ComputerVision-ITAI1378) |
-| ITAI 1371 Machine Learning | Weekly lab work on machine learning basics | [MachineLearning-ITAI1371](MachineLearning-ITAI1371) |
-| ITAI 2372 Artificial Intelligence Applications | How AI is used in finance, hiring, smart cities, and where the field is heading | [AI-Applications-ITAI2372](AI-Applications-ITAI2372) |
+Image processing, classification, object detection and segmentation, and a final project that ships a working app. Everything for this course is in [ComputerVision-ITAI1378](ComputerVision-ITAI1378).
 
-## Featured project
-
-### EcoSort: waste photo classifier (ITAI 1378)
+### Final project: EcoSort
 
 A Streamlit app that takes a photo of a waste item and answers cardboard, glass, metal, paper, plastic, or trash, with a confidence score and a sorting tip. It uses a MobileNetV2 model trained on the TrashNet dataset (2,527 images).
 
@@ -36,15 +30,22 @@ A Streamlit app that takes a photo of a waste item and answers cardboard, glass,
 - Speed: under 1 second per photo in the app.
 - Repository with code, notebook, results, and slides: [ecosort-computer-vision](https://github.com/martinhabash/ecosort-computer-vision)
 
-## Written coursework (ITAI 2372)
+### Labs and assignments
 
-- AI in the Finance Industry
-- AGI in the Finance Industry
-- AI in Hiring and Recruitment
-- AI in Smart Cities and Transportation
-- AI Advancements and Future Trends
+| Work | Topic | Format |
+|---|---|---|
+| [A01 Jupyter Exploration](ComputerVision-ITAI1378/A01-Jupyter-Exploration) | GitHub and Jupyter basics | Report and [repository](https://github.com/martinhabash/jupyter-exploration) |
+| [A02 Image Processing Adventure Quest](ComputerVision-ITAI1378/A02-Image-Processing-Adventure-Quest) | Image file formats | Reflection |
+| [L01 Computer Vision in Autonomous Vehicles](ComputerVision-ITAI1378/L01-Computer-Vision-in-Autonomous-Vehicles) | Computer vision in self-driving cars | Paper |
+| [L02 Image Processing Fundamentals](ComputerVision-ITAI1378/L02-Image-Processing-Fundamentals) | Pixels, brightness, contrast, filters | Reflection |
+| [L03 SVM Image Classification](ComputerVision-ITAI1378/L03-SVM-Image-Classification) | Classifying images with an SVM | Reflective journal |
+| [L04 Chihuahua vs Muffin](ComputerVision-ITAI1378/L04-Chihuahua-vs-Muffin) | Neural network in PyTorch | Notebook and reflection |
+| [L06 Object Detection and Segmentation](ComputerVision-ITAI1378/L06-Object-Detection-and-Segmentation) | YOLO11 and SAM 2 | Notebook and journal |
 
-All five papers are in [AI-Applications-ITAI2372](AI-Applications-ITAI2372).
+## Other AI courses
+
+- [ITAI 2372 Artificial Intelligence Applications](AI-Applications-ITAI2372): five papers on AI in finance, hiring, smart cities, and future trends.
+- [ITAI 1371 Machine Learning](MachineLearning-ITAI1371): links to my lab repositories.
 
 ## Contact
 
