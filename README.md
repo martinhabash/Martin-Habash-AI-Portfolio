@@ -47,6 +47,10 @@ A Streamlit app that takes a photo of a waste item and answers cardboard, glass,
 - [ITAI 2372 Artificial Intelligence Applications](AI-Applications-ITAI2372): five papers on AI in finance, hiring, smart cities, and future trends.
 - [ITAI 1371 Machine Learning](MachineLearning-ITAI1371): links to my lab repositories.
 
+## Presentation
+
+[Pf_Martin_Habash_ITAI1378.pdf](Presentation/Pf_Martin_Habash_ITAI1378.pdf): five slides summarizing this portfolio.
+
 ## Contact
 
 Email: martinkkhabashkk@gmail.com

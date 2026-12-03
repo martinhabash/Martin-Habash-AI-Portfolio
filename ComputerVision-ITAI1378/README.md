@@ -2,7 +2,7 @@
 
 Houston Community College, Applied AI and Robotics program, 2026.
 
-This folder holds my work for the course: a final project that ships a working app, six labs and assignments, and the reflections I wrote for them. The course took me from how a photo is stored as numbers to training and testing models that recognize what is in a photo.
+This folder holds my work for the course: a final project that ships a working app, seven labs and assignments, and the reflections I wrote for them. The course took me from how a photo is stored as numbers to training and testing models that recognize what is in a photo.
 
 ## What I learned
 
