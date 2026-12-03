@@ -4,6 +4,11 @@ Applied AI and Robotics program, Houston Community College.
 
 I am a student building practical AI projects. My strongest work so far is EcoSort, a computer vision app that sorts waste photos into six categories. My coursework also covers machine learning, natural language processing, and how AI is used in finance, hiring, and city transportation.
 
+## Education
+
+- Applied AI and Robotics program, Houston Community College. Three courses remaining, graduating Spring 2027.
+- Bachelor's program in Computer Engineering, Arab American University. Two years completed.
+
 ## Skills and tools
 
 - Python, Jupyter Notebook, Google Colab
